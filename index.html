@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anis | Guru SDIT Ahlul Ibrahim</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(135deg,#fefce8,#ecfeff);
+  color:#1f2937;
+}
+
+.container {
+  max-width:900px;
+  margin:auto;
+  padding:30px;
+}
+
+.card {
+  background:white;
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+h1 {
+  font-size:32px;
+  margin-bottom:6px;
+}
+
+.subtitle {
+  font-size:15px;
+  color:#64748b;
+  margin-bottom:20px;
+}
+
+.quote {
+  background:#f0fdf4;
+  border-left:5px solid #22c55e;
+  padding:15px;
+  font-size:14px;
+  border-radius:10px;
+  margin-bottom:30px;
+}
+
+.menu {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.menu button {
+  padding:20px;
+  border:none;
+  border-radius:16px;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.absensi {
+  background:#22c55e;
+  color:white;
+}
+
+.absensi:hover {
+  background:#16a34a;
+}
+
+.rekap {
+  background:#0ea5e9;
+  color:white;
+}
+
+.rekap:hover {
+  background:#0284c7;
+}
+
+footer {
+  text-align:center;
+  font-size:12px;
+  margin-top:30px;
+  color:#64748b;
+}
+
+@media(max-width:600px){
+  .menu {
+    grid-template-columns:1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <h1>Anis</h1>
+    <div class="subtitle">Guru Kelas 1 • SDIT Ahlul Ibrahim</div>
+
+    <div class="quote">
+      “Setiap anak adalah amanah. Tugas guru bukan hanya mengajar,
+      tetapi menanamkan adab, kesabaran, dan cinta belajar sejak dini.”
+    </div>
+
+    <div class="menu">
+      <button class="absensi" onclick="aksesAbsensi()">
+        📋 Absensi Harian
+      </button>
+
+      <button class="rekap" onclick="window.location.href='https://rekap-ctlf.vercel.app/'">
+        📊 Rekap Absensi
+      </button>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 • Fahrul Hamzidan Pulungan • Web Edukasi Guru Kelas 1 🌱
+  </footer>
+</div>
+
+<script>
+const PASSWORD = "aniscantik";
+
+function aksesAbsensi(){
+  const input = prompt("Masukkan password untuk mengakses Absensi:");
+  if(input === PASSWORD){
+    window.location.href = "https://aniscantik.vercel.app/";
+  } else {
+    alert("Password salah. Akses ditolak.");
+  }
+}
+</script>
+
+</body>
+</html>
